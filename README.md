@@ -1,8 +1,20 @@
-# Adverserial-Attacks-and-Transferability
+# Adversarial Attacks & Transferability
+
+<p align="center">
+  <img src="docs/img/cover.jpg" alt="Adversarial Attacks & Transferability cover" width="560">
+</p>
 
 Team Name - Maha Vikas Aghadi 
 
 This repository contains a Jupyter notebook (`dl-project-3.ipynb`) and accompanying scripts that implement and evaluate adversarial attacks on ImageNet-like data using a pre-trained ResNet-34 backbone. We explore single-step and iterative methods, patch-based attacks, and the transferability of these attacks to other architectures.
+
+## Architecture
+
+<p align="center">
+  <img src="docs/img/architecture.png" alt="Adversarial Attacks & Transferability architecture" width="820">
+</p>
+
+Adversarial sets are generated against ResNet-34, then evaluated unchanged on DenseNet-121 and ViT-B/16.
 
 ## Structure
 
